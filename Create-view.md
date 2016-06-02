@@ -12,3 +12,7 @@ After creating new view click on "View Configure".
 Select the table you want to assign to the view and then select the columns you want to see in the view.
 
 ![Datasource](http://i.imgur.com/eRbQcEQ.png)
+
+You can select custom terminology & view permissions.
+
+![Permissions + terminology](http://i.imgur.com/YESTiIi.png)
