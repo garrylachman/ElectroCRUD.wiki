@@ -13,3 +13,7 @@ Select your _connection type_ first, if you have direct access to the mysql serv
 Fill the rest of the form, click on "Connect" and select the database you want to manage from the right list.
 
 ![Add new project](http://i.imgur.com/QBItcUH.png)
+
+Click on "Save", after adding the project, in projects list click on the green button to open the project.
+
+![Open project](http://i.imgur.com/JGbEBTn.png)
