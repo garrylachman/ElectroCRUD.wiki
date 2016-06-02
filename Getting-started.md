@@ -1,6 +1,8 @@
 ## Terminology
 **Project** - A project represent database db, contains your project _views_.
+
 **View** - A view represent database table.
+
 **Relational View** - Represent the connection between views. you can show related table in selected record.
 
 ## Create new project
