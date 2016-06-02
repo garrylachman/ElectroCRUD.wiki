@@ -6,6 +6,8 @@
 ## Create new project
 Click on "Project" on left side menu and then click on "New Project".
 
+![Projects](http://i.imgur.com/zSF0vzc.png)
+
 Select your _connection type_ first, if you have direct access to the mysql server use "Direct" otherwise you can connect to your MySQL server over SSH Tunnel.
 
 Fill the rest of the form, click on "Connect" and select the database you want to manage from the right list.
