@@ -60,3 +60,28 @@ To delete an account, follow these instructions:
 2. In the **Accounts** list, find the account you wish to delete and click on the **Menu** button (three vertical dots) at the end of the account entry.
 3. Choose **Delete** from the menu.
 4. In the confirmation dialog, click on **Delete** to confirm the deletion.
+
+## Settings
+
+### General Settings
+
+#### Password
+The password protection locks the application at startup and by clicking on the Lock icon in the navigation bar.
+
+To enable the password protection go to *Settings* > *General* > *Password* > turn on the *Enabled* switch.
+
+Before enabling the password protection you have to change the password by clicking on **Change Password** button, enter a new password, and clicking on the *Save* button.
+
+### Data
+
+### Policies
+Policies are rules that applied on the data in order to protect sensitive data like PII/PHI from user's eye.
+ElectroCRUD supports 3 types of rules:
+1. *Full Masking* - Replace all the chars with 1 selected char. example: `1234` will become `####` if the char `#` has been selected.
+2. *Partial Masking* - Replace a number of chars from left or right.
+3. *Fake Data* - Replace the data with fake data, the data faker contains many presets like name, country, city, IP, address, file names, cc, and many more.
+
+The policy is connected to the column via tags. we recommend creating specific tags for policies like `PII.NAME`, and `PII.CC` and avoid to use the tags you create for other uses.
+
+> `PII` represents Personally identifiable information, `PHI` represents Personal health information
+
