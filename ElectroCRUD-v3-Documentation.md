@@ -36,8 +36,27 @@ Account creation is the initial and mandatory step that you must complete in ord
 By following these steps, you can create an account and establish a connection to your desired database, enabling you to use the full functionality of the application.
 
 ### Select Account
-To select active account / switch to another account
-1. Select **Accounts** from the sidebar.
-2. In the **Accounts** list, click on the **Menu** button (three vertical dots) at the end of the account entry.
-3. Choose **Use** from the menu.
-4. If the account has been selected and successfully establishes a connection, a **connected** notification will appear in the right corner and the **status** in the list will be changed to green.
+
+To select the active account or switch to another account, follow these steps:
+
+1. Click on **Accounts** in the sidebar.
+2. In the **Accounts** list, locate the desired account and click on the **Menu** button (three vertical dots) at the end of the account entry.
+3. From the menu that appears, select **Use**.
+4. If the account is successfully selected and a connection is established, a notification indicating "connected" will appear in the top right corner, and the status of the account in the list will change to green.
+
+### Edit Account
+
+To edit an existing account, perform the following steps:
+
+1. Click on **Accounts** in the sidebar.
+2. In the **Accounts** list, locate the account you want to edit and click on the **Menu** button (three vertical dots) at the end of the account entry.
+3. From the menu, select **Edit**.
+
+### Delete Account
+
+To delete an account, follow these instructions:
+
+1. Click on **Accounts** in the sidebar.
+2. In the **Accounts** list, find the account you wish to delete and click on the **Menu** button (three vertical dots) at the end of the account entry.
+3. Choose **Delete** from the menu.
+4. In the confirmation dialog, click on **Delete** to confirm the deletion.
