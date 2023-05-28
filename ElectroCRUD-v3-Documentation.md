@@ -1,7 +1,9 @@
 ## Accounts
-The account module is responsible for managing the connection details to the database and acts as a container for projects. All the data related to a specific account will be stored under an account entity.
+
+The Accounts module is responsible for managing the connection details to the database and serves as a container for projects. All the data related to a specific account will be stored under an account entity.
 
 ### Supported Databases
+
 The application supports the following databases:
 
 * MySQL / MariaDB
@@ -10,25 +12,25 @@ The application supports the following databases:
 * Microsoft SQL Server
 
 ### Account Creation
-Account creation is the initial and mandatory step that you must complete in order to utilize the application. This process allows you to establish a new account with the necessary information to connect to the desired database.
+
+Account creation is the initial and mandatory step that you must complete in order to utilize the application. This process enables you to establish a new account with the necessary information to connect to the desired database.
+
 > Please ensure that you have the required credentials and access rights for the selected database before creating an account.
 
-Account creations steps:
-1. Select "Accounts" from the sidebar menu.
-2. In the accounts screen click on the "Add New" button.
-3. "Account Details" step. 
-    1. Fill in the account name (account identifier, any name your want).
-    2. Select the database software (client) your database is running (MySQL, SQLite, PostgreSQL, SQL server).
-4. "SSH Tunnel" step (if server database selected).
-    * If you are using a ssh tunnel to connect your database server your must turn on the "Enable / Disable SSH Tunneling" switch. if you are not using ssh tunnel click on the "Save & Continue" button.
-    * in "SSH Hostname": the ssh server's hostname, domain, or IP address.
-    * in "Port": the ssh server's port (not the database port).
-    * in "Username": your ssh username.
-    * in "Password": your ssh password (right not key authentication is not supported).
-5. "Database" step:
-    * File Database: in the case of a file database like SQLite just click on the "choose file" button and select the database file.
-    * Server Database: 
-        * If you are using a ssh tunnel to connect your database server your must turn on the "Enable / Disable SSH Tunneling" switch.
-        * 
+#### Account Creation Steps:
 
+1. Select **Accounts** from the menu, then choose **Add New**.
+2. In the **Account Details** step, provide an account name (a unique identifier for the account) and select the database software (client) that your database is running on, such as MySQL, SQLite, PostgreSQL, or SQL Server.
+4. In the **SSH Tunnel** step (if the server database is selected):
+    * If you are not using an SSH tunnel, simply click on **Save & Continue** and proceed to the next step.
+    * Toggle the **Enable / Disable SSH Tunneling** switch to the "on" position.
+    * Enter the SSH server details in the provided form.
+      > Please note that private key authentication is not currently supported, but it will be supported in future updates.
+    * Click on **Save & Continue** to proceed.
+5. In the **Database** step:
+    * If you are using a file-based database like SQLite, click on **Choose File** and select the appropriate database file.
+    * If you are using a server-based database, enter the database server details in the provided form.
+    * Click on **Save & Continue** to proceed.
+6. In the **Connectivity** step, click on the **Test** button to perform a connection test for both SSH and the database. If **ElectroCRUD** successfully establishes a connection, the **Finish** button will be enabled, allowing you to complete the account creation process.
 
+By following these steps, you can create an account and establish a connection to your desired database, enabling you to use the full functionality of the application.
