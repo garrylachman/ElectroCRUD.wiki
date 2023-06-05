@@ -80,7 +80,7 @@ Before enabling password protection, you need to change the password by followin
 ### Data
 
 #### Policies
-Policies are rules applied to the data to protect sensitive information, such as Personally Identifiable Information ([[PII|#glossary]]) or Protected Health Information (PHI), from unauthorized access.
+Policies are rules applied to the data to protect sensitive information, such as Personally Identifiable Information (PII) <sup>[`?`](#glossary)</sup> or Protected Health Information (PHI) <sup>[`?`](#glossary)</sup>, from unauthorized access.
 
 ElectroCRUD supports three types of rules:
 
@@ -112,4 +112,3 @@ To delete a policy, perform the following steps:
 | PHI | Personal health information |
 | CRUD | Create, Read, Update, Delete |
 | Secret Hash | Random chars that is combined with your password while encrypting / decrypting. Prevent burtforce attack to detect encryption algorithm |
-
