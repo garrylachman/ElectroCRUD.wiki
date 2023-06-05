@@ -123,7 +123,10 @@ The view creation is separated into 2 steps: The view creation (just a view name
 2. In the **Add new view** modal, provide a view name (a unique identifier for the view) and select the database table you want your view will represent.
 3. Click on **Save** button to perform the operation.
 #### Configurastion Step
-1.
+1. In **Columns**, on each column use the  **Enabled** switch to enable or disable the column in the view and **Searchable** switch if you want the search in this column.
+2. In **Terminology**, you can use the entity name for singular and plural terms.
+3. In **Permissions**, you can allow or disallow create, update, and delete permissions. Read must be always allowed. 
+4. Click on **Save** button to save the changes.
 
 ## Columns
 
