@@ -105,6 +105,28 @@ To delete a policy, perform the following steps:
 2. Choose **Delete** from the menu.
 3. In the confirmation dialog, click on **Delete** to confirm the deletion.
 
+## Views
+The view represents the table in the database and all the related configurations, actions, and data display. the view is a direct child of an account.
+The view holds the external reference to the table and internal references to table columns, metadata, documentation, tags, permissions, details view template, filters & terminology.
+A table can have multiple views, each view can perform different modifications or/and apply different policies.
+
+### View Creation
+Before creating a view, you must be connected to an account that has at least 1 table.
+The view creation combines creation of view entity and a column entity for each column the table has.
+After the table selection, ElectroCRUD will retrieve the columns list from the database server including the metadata like column type, max length, defaults and etc...
+
+The view creation is separated into 2 steps: The view creation (just a view name & a view table) and the view edit step includes the rest of the configurations.
+
+#### View Creation Steps:
+#### Creation Step
+1. Select **Views** > **Manage Views** from the sidebar, then choose **Add New**.
+2. In the **Add new view** modal, provide a view name (a unique identifier for the view) and select the database table you want your view will represent.
+3. Click on **Save** button to perform the operation.
+#### Configurastion Step
+1.
+
+## Columns
+
 ## Glossary
 | Term | Description |
 | --- | --- |
@@ -112,3 +134,4 @@ To delete a policy, perform the following steps:
 | PHI | Personal health information |
 | CRUD | Create, Read, Update, Delete |
 | Secret Hash | Random chars that is combined with your password while encrypting / decrypting. Prevent burtforce attack to detect encryption algorithm |
+| View | The view represents the table in the database |
