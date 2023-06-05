@@ -65,23 +65,30 @@ To delete an account, follow these instructions:
 
 ### General Settings
 
-#### Password
-The password protection locks the application at startup and by clicking on the Lock icon in the navigation bar.
+#### Password Protection
+The password protection feature allows you to lock the application at startup and by clicking on the Lock icon in the navigation bar.
 
-To enable the password protection go to *Settings* > *General* > *Password* > turn on the *Enabled* switch.
+To enable password protection, follow these steps:
+1. Go to *Settings* > *General* > *Password*.
+2. Toggle the *Enabled* switch to the "on" position.
 
-Before enabling the password protection you have to change the password by clicking on **Change Password** button, enter a new password, and clicking on the *Save* button.
+Before enabling password protection, you need to change the password by following these steps:
+1. Click on the **Change Password** button.
+2. Enter a new password.
+3. Click on the *Save* button.
 
 ### Data
 
 #### Policies
-Policies are rules that applied on the data in order to protect sensitive data like PII/PHI from user's eye.
-ElectroCRUD supports 3 types of rules:
-1. *Full Masking* - Replace all the chars with 1 selected char. example: `1234` will become `####` if the char `#` has been selected.
-2. *Partial Masking* - Replace a number of chars from left or right.
-3. *Fake Data* - Replace the data with fake data, the data faker contains many presets like name, country, city, IP, address, file names, cc, and many more.
+Policies are rules applied to the data to protect sensitive information, such as Personally Identifiable Information (PII) or Protected Health Information (PHI), from unauthorized access.
 
-The policy is connected to the column via tags. we recommend creating specific tags for policies like `PII.NAME`, and `PII.CC` and avoid to use the tags you create for other uses.
+ElectroCRUD supports three types of rules:
+
+1. *Full Masking*: Replaces all the characters in the data with a selected character. For example, if the character `#` is selected, `1234` will become `####`.
+2. *Partial Masking*: Replaces a specified number of characters from either the left or right side of the data.
+3. *Fake Data*: Replaces the original data with generated fake data. The data faker offers various presets, including names, countries, cities, IP addresses, addresses, file names, credit card numbers, and more.
+
+Policies are associated with columns through tags. It is recommended to create specific tags for policies, such as `PII.NAME` and `PII.CC`, and avoid using tags created for other purposes.
 
 ## Glossary
 | Term | Description |
