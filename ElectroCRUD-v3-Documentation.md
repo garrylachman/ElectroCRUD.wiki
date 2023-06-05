@@ -80,7 +80,7 @@ Before enabling password protection, you need to change the password by followin
 ### Data
 
 #### Policies
-Policies are rules applied to the data to protect sensitive information, such as Personally Identifiable Information ([[PII|Glossary]]) or Protected Health Information (PHI), from unauthorized access.
+Policies are rules applied to the data to protect sensitive information, such as Personally Identifiable Information ([[PII|#glossary]]) or Protected Health Information (PHI), from unauthorized access.
 
 ElectroCRUD supports three types of rules:
 
