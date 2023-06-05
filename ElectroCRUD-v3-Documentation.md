@@ -1,6 +1,8 @@
 ## Accounts
 
-The Accounts module is responsible for managing the connection details to the database and serves as a container for projects. All the data related to a specific account will be stored under an account entity.
+The Accounts module plays a crucial role in managing the connection details to the database and serves as a central container for projects within the application. It acts as a foundation for organizing and storing all the relevant data associated with a specific account.
+
+Under the account entity, various pieces of information related to the account are stored. This includes the account's connection details, such as the host address, port number, username, and password, necessary for establishing a secure and reliable connection to the database.
 
 ### Supported Databases
 
@@ -107,9 +109,23 @@ To delete a policy, perform the following steps:
 
 ## Views
 
-A view represents a table in the database along with its related configurations, actions, and data display. Each view is a direct child of an account entity. 
+A view is a powerful construct that represents a specific table within the database, complete with its associated configurations, actions, and data display settings. It serves as a virtual representation of the underlying table, allowing users to interact with and manipulate the data in a customized manner.
 
-The view entity contains external references to the table and internal references to table columns, metadata, documentation, tags, permissions, details view templates, filters, and terminology. Multiple views can be created for a single table, each with its own modifications and applied policies.
+Each view is directly linked to an account entity, establishing a clear relationship between the view and the account to which it belongs. This enables seamless organization and management of views within the application.
+
+The view entity contains various essential components that contribute to its functionality and behavior. These include external references to the table it represents, ensuring that the view remains connected to the correct underlying data. Additionally, internal references to table columns enable the view to understand and work with the specific data fields within the table.
+
+Metadata associated with the view provides additional information about the view itself, such as its name, description, creation date, and last modification timestamp. Documentation related to the view allows users to provide detailed explanations and instructions for working with the view, enhancing its usability and understanding.
+
+Tags can be assigned to the view, enabling categorization and classification based on specific criteria. Permissions associated with the view determine the actions users can perform on the view, such as read, write, update, or delete, ensuring proper access control and security.
+
+The view entity also supports the use of details view templates, which define the layout and presentation of the view's data. By customizing the details view template, users can tailor the visual representation of the data according to their specific requirements.
+
+Filters provide a means to narrow down the displayed data within the view, allowing users to focus on specific subsets of information based on predefined criteria or user-defined filters.
+
+Terminology settings enable users to define the language used in the view, including singular and plural terms associated with the data. This customization enhances the user experience by aligning the view's terminology with the user's preferences and domain-specific language.
+
+Multiple views can be created for a single table, each with its own set of modifications and applied policies. This flexibility empowers users to create different perspectives and configurations of the same underlying data, catering to various needs and use cases within the application.
 
 ### View Creation
 
