@@ -54,7 +54,7 @@ To edit an existing account, perform the following steps:
 
 ### Delete Account
 
-To delete an account, follow these instructions:
+To delete an account, perform the following steps:
 
 1. Click on **Accounts** in the sidebar.
 2. In the **Accounts** list, find the account you wish to delete and click on the **Menu** button (three vertical dots) at the end of the account entry.
@@ -80,7 +80,7 @@ Before enabling password protection, you need to change the password by followin
 ### Data
 
 #### Policies
-Policies are rules applied to the data to protect sensitive information, such as Personally Identifiable Information (PII) or Protected Health Information (PHI), from unauthorized access.
+Policies are rules applied to the data to protect sensitive information, such as Personally Identifiable Information ([[PII|Glossary]]) or Protected Health Information (PHI), from unauthorized access.
 
 ElectroCRUD supports three types of rules:
 
@@ -89,6 +89,21 @@ ElectroCRUD supports three types of rules:
 3. *Fake Data*: Replaces the original data with generated fake data. The data faker offers various presets, including names, countries, cities, IP addresses, addresses, file names, credit card numbers, and more.
 
 Policies are associated with columns through tags. It is recommended to create specific tags for policies, such as `PII.NAME` and `PII.CC`, and avoid using tags created for other purposes.
+
+##### Edit Policy
+
+To edit an existing policy, perform the following steps:
+
+1. In the **Policies** list, locate the policy you want to edit and click on the **Menu** button (three vertical dots) at the end of the policy entry.
+2. From the menu, select **Edit**.
+
+##### Delete Policy
+
+To delete a policy, perform the following steps:
+
+1. In the **Policies** list, locate the policy you want to edit and click on the **Menu** button (three vertical dots) at the end of the policy entry.
+2. Choose **Delete** from the menu.
+3. In the confirmation dialog, click on **Delete** to confirm the deletion.
 
 ## Glossary
 | Term | Description |
