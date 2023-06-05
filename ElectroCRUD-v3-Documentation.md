@@ -106,29 +106,31 @@ To delete a policy, perform the following steps:
 3. In the confirmation dialog, click on **Delete** to confirm the deletion.
 
 ## Views
-The view represents the table in the database and all the related configurations, actions, and data display. the view is a direct child of an account.
-The view holds the external reference to the table and internal references to table columns, metadata, documentation, tags, permissions, details view template, filters & terminology.
-A table can have multiple views, each view can perform different modifications or/and apply different policies.
+
+A view represents a table in the database along with its related configurations, actions, and data display. Each view is a direct child of an account entity. 
+
+The view entity contains external references to the table and internal references to table columns, metadata, documentation, tags, permissions, details view templates, filters, and terminology. Multiple views can be created for a single table, each with its own modifications and applied policies.
 
 ### View Creation
-Before creating a view, you must be connected to an account that has at least 1 table.
-The view creation combines creation of view entity and a column entity for each column the table has.
-After the table selection, ElectroCRUD will retrieve the columns list from the database server including the metadata like column type, max length, defaults and etc...
 
-The view creation is separated into 2 steps: The view creation (just a view name & a view table) and the view edit step includes the rest of the configurations.
+Before creating a view, ensure that you are connected to an account that has at least one table available.
+
+The view creation process involves two steps: creating the view entity and creating a column entity for each column in the table. When selecting a table, ElectroCRUD retrieves the column list from the database server, including metadata such as column type, maximum length, defaults, etc.
 
 #### View Creation Steps:
-#### Creation Step
-1. Select **Views** > **Manage Views** from the sidebar, then choose **Add New**.
-2. In the **Add new view** modal, provide a view name (a unique identifier for the view) and select the database table you want your view will represent.
-3. Click on **Save** button to perform the operation.
-#### Configurastion Step
-1. In **Columns**, on each column use the  **Enabled** switch to enable or disable the column in the view and **Searchable** switch if you want the search in this column.
-2. In **Terminology**, you can use the entity name for singular and plural terms.
-3. In **Permissions**, you can allow or disallow create, update, and delete permissions. Read must be always allowed. 
-4. Click on **Save** button to save the changes.
 
-## Columns
+##### Creation Step
+1. Click on **Views** in the sidebar, then select **Manage Views** and choose **Add New**.
+2. In the **Add New View** modal, provide a unique view name (identifier) and select the database table you want the view to represent.
+3. Click on the **Save** button to proceed.
+
+##### Configuration Step
+1. In the **Columns** section, enable or disable each column in the view using the **Enabled** switch. You can also choose to make the column searchable by using the **Searchable** switch.
+2. In the **Terminology** section, define the singular and plural terms for the entity.
+3. In the **Permissions** section, set the permissions for creating, updating, and deleting records. Read permission is always allowed.
+4. Click on the **Save** button to save the changes.
+
+By following these steps, you can create a new view and configure its properties according to your requirements.
 
 ## Glossary
 | Term | Description |
