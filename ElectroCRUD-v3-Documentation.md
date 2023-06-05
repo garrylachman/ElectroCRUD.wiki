@@ -74,7 +74,7 @@ Before enabling the password protection you have to change the password by click
 
 ### Data
 
-### Policies
+#### Policies
 Policies are rules that applied on the data in order to protect sensitive data like PII/PHI from user's eye.
 ElectroCRUD supports 3 types of rules:
 1. *Full Masking* - Replace all the chars with 1 selected char. example: `1234` will become `####` if the char `#` has been selected.
@@ -83,5 +83,11 @@ ElectroCRUD supports 3 types of rules:
 
 The policy is connected to the column via tags. we recommend creating specific tags for policies like `PII.NAME`, and `PII.CC` and avoid to use the tags you create for other uses.
 
-> `PII` represents Personally identifiable information, `PHI` represents Personal health information
+## Glossary
+| Term | Description |
+| --- | --- |
+| PII | Personally identifiable information |
+| PHI | Personal health information |
+| CRUD | Create, Read, Update, Delete |
+| Secret Hash | Random chars that is combined with your password while encrypting / decrypting. Prevent burtforce attack to detect encryption algorithm |
 
